@@ -1,0 +1,17 @@
+[
+    {
+        "name": "sanket",
+        "average": 49.0,
+        "grade": "F"
+    },
+    {
+        "name": "Alex Volkan",
+        "average": 82.8,
+        "grade": "B"
+    },
+    {
+        "name": "John Deo",
+        "average": 83.6,
+        "grade": "B"
+    }
+]
